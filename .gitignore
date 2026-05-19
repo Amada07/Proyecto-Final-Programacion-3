@@ -1,0 +1,12 @@
+# Angular
+Frontend/hospital-la-bendicion (Angular)/node_modules/
+Frontend/hospital-la-bendicion (Angular)/dist/
+Frontend/hospital-la-bendicion (Angular)/.angular/
+
+# Backend
+Backend/Hospital_La_Bendicion_2026/.gradle/
+Backend/Hospital_La_Bendicion_2026/build/
+Backend/Hospital_La_Bendicion_2026/.idea/
+
+*.log
+.env
